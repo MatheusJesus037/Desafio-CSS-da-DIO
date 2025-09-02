@@ -1,0 +1,218 @@
+/* =========================
+   RESET BÁSICO
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f0f2f5;
+}
+
+/* =========================
+   HEADER / BANNER
+========================= */
+.banner {
+  background: linear-gradient(135deg, #4a90e2, #50e3c2);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.banner .logo img {
+  width: 120px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.banner .logo img:hover {
+  transform: rotate(-10deg);
+}
+
+.banner h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+.banner p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.banner button {
+  padding: 15px 35px;
+  background: #ffcc00;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.banner button:hover {
+  background: #e6b800;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* =========================
+   MAIN / SEÇÕES
+========================= */
+main {
+  padding: 60px 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* H2 estilizado */
+section h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #4a90e2;
+  position: relative;
+}
+
+section h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #50e3c2;
+  margin: 10px auto 0;
+  border-radius: 2px;
+}
+
+/* Seções P */
+section p {
+  font-size: 1rem;
+  margin-bottom: 30px;
+  text-align: center;
+  color: #555;
+}
+
+/* Modules List */
+.modules-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.module {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  flex: 1 1 250px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.module:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.2);
+}
+
+.module span {
+  display: block;
+  font-weight: 700;
+  color: #4a90e2;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+/* Transform World */
+#transform-world {
+  background: linear-gradient(135deg, #ff6a00, #ffcc00);
+  padding: 80px 20px;
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  border-radius: 12px;
+  margin: 50px 0;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* Professional Challenges */
+#professional-challenges {
+  text-align: center;
+}
+
+#professional-challenges img {
+  max-width: 100%;
+  border-radius: 16px;
+  margin: 25px 0;
+  transition: transform 0.3s ease;
+}
+
+#professional-challenges img:hover {
+  transform: scale(1.03);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer img.dio-logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+
+footer a {
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+@media (max-width: 768px) {
+  .banner h1 {
+    font-size: 2rem;
+  }
+
+  .banner p {
+    font-size: 1rem;
+  }
+
+  .modules-list {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #transform-world {
+    font-size: 1.5rem;
+  }
+}
